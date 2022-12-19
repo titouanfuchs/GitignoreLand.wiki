@@ -1,4 +1,6 @@
-Prevent RiderLink and Idea files to be commited to repo
+Prevent RiderLink and Idea files to be commited to repo.
+
+Tested with UnrealEngine 5.1
 
 ```
 # Visual Studio 2015 user specific files
