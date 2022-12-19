@@ -1,3 +1,5 @@
+Prevent RiderLink and Idea files to be commited to repo
+
 ```
 # Visual Studio 2015 user specific files
 .vs/
